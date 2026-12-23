@@ -10,10 +10,8 @@ description: Install NestJS Myanmar Payments from npm and register MyanmarPaymen
 > **Requires** Node.js 20+ and NestJS 10 to 12, on the Express (`@nestjs/platform-express`) or Fastify (`@nestjs/platform-fastify`) adapter.
 
 ```bash
-npm install @laranex/nestjs-myanmar-payments@next
+npm install @laranex/nestjs-myanmar-payments
 ```
-
-Until v4.0.0 is released the package ships `4.0.0-dev.*` pre-releases, so install the `next` tag.
 
 The package is a thin NestJS layer over [`@laranex/myanmar-payments`](https://github.com/laranex/node-myanmar-payments), which npm installs alongside it.
 

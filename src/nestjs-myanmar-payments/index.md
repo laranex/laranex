@@ -6,5 +6,5 @@ requirements:
   - NestJS 10, 11 or 12
   - Node Myanmar Payments v4 (installed automatically)
 github: https://github.com/laranex/nestjs-myanmar-payments
-install: npm install @laranex/nestjs-myanmar-payments@next
+install: npm install @laranex/nestjs-myanmar-payments
 ---
